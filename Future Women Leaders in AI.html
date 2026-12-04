@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Future Women Leaders in AI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f4fb; --surface:#ffffff; --ink:#1d1440; --muted:#5a5379; --line:#ddd7ee;
+  --violet:#5632d6; --violet-soft:#e7e1fb; --pink:#ff5c8a; --mint:#b7f0d4; --on-violet:#ffffff;
+  --display:'Bricolage Grotesque','Trebuchet MS',system-ui,sans-serif;
+  --body:'Instrument Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#140e2b;--surface:#1e1640;--ink:#f1edff;--muted:#b3abd6;--line:#382d68;--violet:#9d86ff;--violet-soft:#2c2058;--on-violet:#140e2b;--mint:#2a6b53}
+}
+:root[data-theme="dark"]{--bg:#140e2b;--surface:#1e1640;--ink:#f1edff;--muted:#b3abd6;--line:#382d68;--violet:#9d86ff;--violet-soft:#2c2058;--on-violet:#140e2b;--mint:#2a6b53}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--body)}
+h1,h2,h3{font-family:var(--display);line-height:1.08;margin:0;letter-spacing:-.02em}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 1.25rem}
+section{padding:4.5rem 0}
+h2{font-size:clamp(1.9rem,4.5vw,2.9rem);font-weight:800;max-width:18ch}
+.lede{color:var(--muted);max-width:60ch;margin-top:1rem}
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:.8rem;padding-bottom:.8rem}
+.brand{font:800 1.05rem var(--display);text-decoration:none}
+nav{display:flex;gap:1.2rem;font-size:.95rem;overflow-x:auto}
+nav a{text-decoration:none;color:var(--muted);white-space:nowrap}
+nav a:hover{color:var(--ink)}
+@media(max-width:640px){nav a:nth-child(n+4){display:none}}
+
+/* hero */
+.hero{padding:4rem 0 3rem}
+.hero h1{font-size:clamp(3rem,10vw,7rem);font-weight:800;letter-spacing:-.04em}
+.hero h1 span{display:block}
+.hero h1 .l2{color:var(--violet)}
+.hero p.sub{font-size:1.25rem;max-width:44ch;margin-top:1.5rem;color:var(--muted)}
+.cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
+.btn{display:inline-block;padding:.85rem 1.4rem;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--ink)}
+.btn.primary{background:var(--violet);border-color:var(--violet);color:var(--on-violet)}
+.path{margin-top:3.5rem;overflow-x:auto;padding-bottom:.5rem}
+.path ol{list-style:none;margin:0;padding:0;display:flex;min-width:760px;position:relative}
+.path ol::before{content:"";position:absolute;left:0;right:0;top:14px;height:3px;background:linear-gradient(90deg,var(--violet),var(--pink));border-radius:3px}
+.path li{flex:1;position:relative;padding-top:2.2rem;font-weight:600;font-size:.95rem}
+.path li::before{content:"";position:absolute;top:6px;left:0;width:19px;height:19px;border-radius:50%;background:var(--bg);border:4px solid var(--violet)}
+.path li:last-child::before{border-color:var(--pink);background:var(--pink)}
+
+/* problems */
+.barriers{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.5rem 2.5rem;margin-top:2.5rem}
+.barriers div{border-top:3px solid var(--ink);padding-top:.9rem}
+.barriers h3{font-size:1.2rem;margin-bottom:.4rem}
+.barriers p{color:var(--muted);font-size:1rem}
+
+/* modules */
+.modules{background:var(--violet-soft)}
+.mod{display:grid;grid-template-columns:minmax(220px,300px) 1fr;gap:2rem;margin-top:2.5rem;align-items:start}
+@media(max-width:760px){.mod{grid-template-columns:1fr}}
+.tabs{display:flex;flex-direction:column;gap:.4rem}
+@media(max-width:760px){.tabs{flex-direction:row;overflow-x:auto;padding-bottom:.5rem}.tabs button{white-space:nowrap}}
+.tabs button{font:600 .98rem var(--body);text-align:left;padding:.7rem 1rem;border-radius:12px;border:2px solid transparent;background:transparent;color:var(--ink);cursor:pointer}
+.tabs button:hover{background:var(--surface)}
+.tabs button[aria-selected="true"]{background:var(--surface);border-color:var(--violet)}
+.panel{background:var(--surface);border-radius:20px;padding:2rem;min-height:300px;border:1px solid var(--line)}
+.panel h3{font-size:1.9rem;font-weight:800;margin-bottom:.8rem}
+.panel .tag{display:inline-block;background:var(--mint);color:var(--ink);font-weight:600;font-size:.9rem;padding:.25rem .8rem;border-radius:999px;margin-top:1.2rem}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .panel .tag{color:var(--ink)}}
+
+/* pilot */
+.weeks{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem;margin-top:2.5rem}
+.week{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:1.4rem}
+.week h3{font-size:1.15rem;color:var(--violet);margin-bottom:.2rem}
+.week h4{font:700 1.1rem var(--display);margin:0 0 .6rem}
+.week p{color:var(--muted);font-size:.98rem}
+.week p.out{margin-top:.8rem;padding-top:.8rem;border-top:1px dashed var(--line);color:var(--ink);font-size:.92rem}
+.status{margin-top:2rem;padding:1.1rem 1.4rem;border-left:5px solid var(--pink);background:var(--surface);border-radius:0 12px 12px 0;max-width:68ch}
+
+/* responsible */
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem;margin-top:2.5rem}
+.rule{padding:1.4rem;border-radius:16px;background:var(--surface);border:1px solid var(--line)}
+.rule h3{font-size:1.15rem;margin-bottom:.4rem}
+.rule p{color:var(--muted);font-size:1rem}
+
+/* sdg */
+.sdg{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:2rem}
+.sdg span{padding:.55rem 1.1rem;border-radius:999px;border:2px solid var(--violet);font-weight:600}
+.sdg span b{color:var(--violet)}
+
+footer{padding:2.5rem 0 3rem;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">Future Women Leaders in AI</a>
+    <nav aria-label="Sections">
+      <a href="#problem">The gap</a><a href="#journey">The journey</a><a href="#pilot">Pilot plan</a><a href="#responsible">Responsible AI</a><a href="#goals">Goals</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <h1><span>Learn AI.</span><span class="l2">Lead AI.</span></h1>
+    <p class="sub">A connected path for women and girls: from first curiosity to learning, mentors, opportunities and leadership.</p>
+    <div class="cta">
+      <a class="btn primary" href="#journey">Explore the journey</a>
+      <a class="btn" href="#pilot">See the pilot plan</a>
+    </div>
+    <div class="path" aria-label="The participant journey">
+      <ol>
+        <li>Discover AI</li><li>Assess skills</li><li>Learn</li><li>Explore careers</li><li>Meet mentors</li><li>Find opportunities</li><li>Lead projects</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section id="problem">
+  <div class="wrap">
+    <h2>Talent is not the gap. Access is.</h2>
+    <p class="lede">Women remain underrepresented in AI. The barriers are structural, and they cost the field the diverse perspectives it needs to build ethical, human-centred technology.</p>
+    <div class="barriers">
+      <div><h3>Awareness</h3><p>Limited knowledge of AI concepts, study pathways and careers.</p></div>
+      <div><h3>Learning access</h3><p>Unequal access to structured technical learning, practical projects and certifications.</p></div>
+      <div><h3>Mentors and role models</h3><p>Hard to find the right mentor, and few visible women leaders to follow.</p></div>
+      <div><h3>Opportunities</h3><p>Scholarships, internships, fellowships and hackathons are scattered and hard to verify.</p></div>
+      <div><h3>Networks</h3><p>Restricted access to peers and professionals for collaboration and growth.</p></div>
+      <div><h3>Confidence</h3><p>Communication, decision-making and leadership skills need room to practise.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="modules" id="journey">
+  <div class="wrap">
+    <h2>One journey, ten ways to support it</h2>
+    <p class="lede">Courses and one-off events rarely add up to continuous support. These modules work together, with human mentors and reviewers at every consequential step.</p>
+    <div class="mod">
+      <div class="tabs" role="tablist" aria-label="Platform modules" id="tabs"></div>
+      <div class="panel" id="panel" role="tabpanel" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section id="pilot">
+  <div class="wrap">
+    <h2>Start with a four-week pilot</h2>
+    <p class="lede">Validate what participants need before building a custom platform. The pilot uses a simple portal, curated resources, forms and approved AI tools.</p>
+    <div class="weeks">
+      <div class="week"><h3>Week 1</h3><h4>Research and planning</h4><p>Collect information on women’s participation and barriers in AI. Identify participants and mentors. Finalise activities and schedule.</p><p class="out">Research notes, stakeholder list, pilot plan</p></div>
+      <div class="week"><h3>Week 2</h3><h4>Awareness and skills</h4><p>Create posters and presentations. Run introductory AI sessions. Introduce ChatGPT and Gemini with safe-use guidance.</p><p class="out">Session agenda, materials, attendance, feedback</p></div>
+      <div class="week"><h3>Week 3</h3><h4>Leadership and networking</h4><p>Hold AI skills and leadership workshops. Encourage AI projects. Connect students with mentors and industry professionals.</p><p class="out">Workshop evidence, project ideas, mentor records</p></div>
+      <div class="week"><h3>Week 4</h3><h4>Evaluation and documentation</h4><p>Collect feedback, review progress and achievements, prepare reports, and plan the next cycle.</p><p class="out">Evaluation summary, final report, next-cycle plan</p></div>
+    </div>
+    <p class="status"><strong>Where we are:</strong> the project has just started. The title, problem statement, objectives and AI tools are chosen. Next: begin implementation, run awareness activities and build leadership opportunities. Results will be reported only once they are collected.</p>
+  </div>
+</section>
+
+<section id="responsible" class="modules">
+  <div class="wrap">
+    <h2>AI that supports people, never replaces them</h2>
+    <div class="rules">
+      <div class="rule"><h3>Fairness</h3><p>Recommendations must not narrow opportunities based on gender, age, location, disability or background.</p></div>
+      <div class="rule"><h3>Privacy</h3><p>Collect only what the programme needs, explain why, and never put sensitive details into public AI tools.</p></div>
+      <div class="rule"><h3>Transparency</h3><p>Participants are told when AI is involved, that it can be wrong, and how to reach a human.</p></div>
+      <div class="rule"><h3>Human oversight</h3><p>Mentor matches, sensitive concerns and public claims are reviewed by authorised people.</p></div>
+      <div class="rule"><h3>Verified sources</h3><p>Every opportunity lists its source, eligibility, deadline and the date it was last checked.</p></div>
+      <div class="rule"><h3>Accessibility</h3><p>Plain language, beginner entry points, mobile and low-bandwidth friendly, captions where feasible.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="goals">
+  <div class="wrap">
+    <h2>What success looks like</h2>
+    <p class="lede">More women reaching AI learning, mentors, opportunities and leadership, with outcomes judged on participation, learning progress, mentorship engagement, opportunity awareness and participant feedback. The project supports five UN Sustainable Development Goals:</p>
+    <div class="sdg">
+      <span><b>SDG 5</b> Gender Equality</span>
+      <span><b>SDG 4</b> Quality Education</span>
+      <span><b>SDG 8</b> Decent Work and Economic Growth</span>
+      <span><b>SDG 9</b> Industry, Innovation and Infrastructure</span>
+      <span><b>SDG 10</b> Reduced Inequalities</span>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Future Women Leaders in AI · Project report, October 2026</p>
+    <p>AICW Fellowship 2.0 · 2026</p>
+  </div>
+</footer>
+
+<script>
+const M=[
+["Personalised learning","Recommends courses, tutorials and certifications based on interests and self-reported skill level, across beginner, intermediate and advanced paths. Every recommendation explains why it was made, and participants can choose alternatives.","Learn"],
+["Career guidance","Explains pathways in AI, machine learning and data science, with support for career planning, resume building and interview practice. It informs; it never promises a job or judges employability.","Explore"],
+["Mentor matching","Suggests mentor and mentee pairs from voluntarily shared interests, expertise, goals and availability. A human coordinator confirms every match, and both sides get clear expectations and safeguarding guidance.","Connect"],
+["AI chatbot assistant","Answers common questions about AI learning, activities and platform navigation using approved content. It says it is AI, links its sources, and passes uncertain or sensitive questions to a person.","Ask"],
+["Scholarship and internship finder","Collects scholarships, internships, fellowships, hackathons, research programmes and jobs. Each listing shows source, eligibility, mode, deadline and last-checked date. Expired or unverified ones are removed or flagged.","Discover"],
+["Networking community","A space to share learning, form teams and collaborate on AI projects, with guidelines for respectful communication, privacy, harassment reporting and moderation.","Collaborate"],
+["Leadership development","Practice in communication, confidence, teamwork, decision-making, presentations and ethical leadership through group discussions, project presentations, peer feedback and role-model sessions.","Lead"],
+["Skill assessment and progress","Short quizzes, self-assessment and practical tasks that show learning needs and next steps. Results are for feedback only, never for high-stakes selection.","Track"],
+["Ethical AI hub","Resources on fairness, transparency, privacy, explainability, safety and gender bias, encouraging participants to ask who a system might exclude.","Question"],
+["Achievements and certificates","Recognises completed modules, workshops, mentoring milestones and projects. Certificates are issued only by the authorised organiser and describe what was actually achieved.","Recognise"]
+];
+const tabs=document.getElementById('tabs'),panel=document.getElementById('panel');
+function show(i){
+  [...tabs.children].forEach((b,j)=>{b.setAttribute('aria-selected',j===i);b.tabIndex=j===i?0:-1});
+  panel.innerHTML='';
+  const h=document.createElement('h3'),p=document.createElement('p'),t=document.createElement('span');
+  h.textContent=M[i][0];p.textContent=M[i][1];t.className='tag';t.textContent=M[i][2];
+  panel.append(h,p,t);
+}
+M.forEach((m,i)=>{
+  const b=document.createElement('button');
+  b.type='button';b.role='tab';b.textContent=m[0];
+  b.addEventListener('click',()=>show(i));
+  b.addEventListener('keydown',e=>{
+    const k={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key];
+    if(k){e.preventDefault();const n=(i+k+M.length)%M.length;show(n);tabs.children[n].focus()}
+  });
+  tabs.append(b);
+});
+show(0);
+</script>
+</body>
+</html>
